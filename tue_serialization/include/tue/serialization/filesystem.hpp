@@ -1,13 +1,13 @@
-#ifndef TUE_SERIALIZATION_FILESYSTEM_H_
-#define TUE_SERIALIZATION_FILESYSTEM_H_
+#ifndef TUE_SERIALIZATION_FILESYSTEM_HPP_
+#define TUE_SERIALIZATION_FILESYSTEM_HPP_
 
 #include <istream>
 #include <string>
 #include <vector>
 
-#include "archive.h"
-#include "input_archive.h"
-#include "output_archive.h"
+#include "archive.hpp"
+#include "input_archive.hpp"
+#include "output_archive.hpp"
 
 namespace tue
 {

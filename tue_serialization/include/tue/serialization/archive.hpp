@@ -1,10 +1,10 @@
-#ifndef TUE_SERIALIZATION_ARCHIVE_H_
-#define TUE_SERIALIZATION_ARCHIVE_H_
+#ifndef TUE_SERIALIZATION_ARCHIVE_HPP_
+#define TUE_SERIALIZATION_ARCHIVE_HPP_
 
 #include <sstream>
 #include <vector>
 
-#include "tue/serialization/version.h"
+#include "tue/serialization/version.hpp"
 
 namespace tue
 {
