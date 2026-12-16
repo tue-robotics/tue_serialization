@@ -1,9 +1,9 @@
-#ifndef TUE_SERIALIZATION_OUTPUT_ARCHIVE_H_
-#define TUE_SERIALIZATION_OUTPUT_ARCHIVE_H_
+#ifndef TUE_SERIALIZATION_OUTPUT_ARCHIVE_HPP_
+#define TUE_SERIALIZATION_OUTPUT_ARCHIVE_HPP_
 
 #include <iostream>
 
-#include "tue/serialization/version.h"
+#include "tue/serialization/version.hpp"
 
 namespace tue
 {

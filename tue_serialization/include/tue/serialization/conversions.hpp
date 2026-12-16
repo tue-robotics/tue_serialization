@@ -1,9 +1,9 @@
-#ifndef TUE_SERIALIZATION_CONVERSIONS_H_
-#define TUE_SERIALIZATION_CONVERSIONS_H_
+#ifndef TUE_SERIALIZATION_CONVERSIONS_HPP_
+#define TUE_SERIALIZATION_CONVERSIONS_HPP_
 
-#include "archive.h"
-#include "input_archive.h"
-#include "output_archive.h"
+#include "archive.hpp"
+#include "input_archive.hpp"
+#include "output_archive.hpp"
 
 #include <istream>
 #include <ostream>

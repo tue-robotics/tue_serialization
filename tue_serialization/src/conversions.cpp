@@ -1,6 +1,6 @@
-#include "tue/serialization/conversions.h"
-#include "tue/serialization/archive.h"
-#include "tue/serialization/output_archive.h"
+#include "tue/serialization/conversions.hpp"
+#include "tue/serialization/archive.hpp"
+#include "tue/serialization/output_archive.hpp"
 
 #include <cstring> // std::memcpy
 #include <ios>

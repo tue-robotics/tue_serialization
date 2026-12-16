@@ -1,11 +1,11 @@
 #include <gtest/gtest.h>
 
-#include <tue/serialization/archive.h>
-#include <tue/serialization/input_archive.h>
-#include <tue/serialization/output_archive.h>
+#include <tue/serialization/archive.hpp>
+#include <tue/serialization/input_archive.hpp>
+#include <tue/serialization/output_archive.hpp>
 
-#include <tue/serialization/filesystem.h>
-#include <tue/serialization/version.h>
+#include <tue/serialization/filesystem.hpp>
+#include <tue/serialization/version.hpp>
 
 #include <fstream>
 #include <sstream>

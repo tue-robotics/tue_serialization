@@ -1,7 +1,7 @@
-#include "tue/serialization/filesystem.h"
+#include "tue/serialization/filesystem.hpp"
 
-#include "tue/serialization/archive.h"
-#include "tue/serialization/conversions.h"
+#include "tue/serialization/archive.hpp"
+#include "tue/serialization/conversions.hpp"
 
 #include <fstream>
 #include <string>
